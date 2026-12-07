@@ -1,0 +1,30 @@
+{
+  "agents": {
+    "claude": {
+      "kind": "claude",
+      "model": "",
+      "effort": "",
+      "extra_args": ["--setting-sources", "project,local"]
+    },
+    "codex": {
+      "kind": "codex",
+      "model": "",
+      "effort": "",
+      "extra_args": []
+    },
+    "grok": {
+      "kind": "cursor",
+      "model": "grok-4.7-high",
+      "effort": "",
+      "extra_args": []
+    },
+    "cursor": {
+      "kind": "cursor",
+      "model": "",
+      "effort": "",
+      "extra_args": []
+    }
+  },
+  "participants": ["claude", "codex", "grok"],
+  "driver": "claude"
+}

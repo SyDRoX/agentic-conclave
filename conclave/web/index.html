@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>conclave</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app" class="no-standing">
+  <aside id="sidebar">
+    <div id="brand">conclave</div>
+    <button id="new-run" class="action" type="button">+ new run</button>
+    <ul id="runs"></ul>
+  </aside>
+  <main id="main">
+    <header id="title"></header>
+    <section id="log"></section>
+    <footer id="dock">
+      <div id="status"></div>
+      <label id="prompt">
+        <span id="ps1">you&gt;</span>
+        <textarea id="input" rows="1" spellcheck="false" autocomplete="off" autofocus></textarea>
+      </label>
+      <div id="hint"></div>
+    </footer>
+  </main>
+  <aside id="standing"></aside>
+</div>
+<datalist id="directories"></datalist>
+<script src="app.js"></script>
+</body>
+</html>
